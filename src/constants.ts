@@ -1,4 +1,5 @@
 // Importing tech logos
+import assembly from "./assets/tech/assembly.png";
 import bootstrap from "./assets/tech/bootstrap.png";
 import csharp from "./assets/tech/csharp.png";
 import cpp from "./assets/tech/cpp.png";
@@ -131,24 +132,8 @@ export const experiences: Experience[] = [
 // Categorizing technologies
 export const languages: Technology[] = [
   {
-    name: "HTML",
-    icon: html,
-  },
-  {
-    name: "CSS",
-    icon: css,
-  },
-  {
-    name: "JavaScript",
-    icon: javascript,
-  },
-  {
-    name: "TypeScript",
-    icon: typescript,
-  },
-  {
-    name: "C#",
-    icon: csharp,
+    name: "Python",
+    icon: python,
   },
   {
     name: "C++",
@@ -159,12 +144,32 @@ export const languages: Technology[] = [
     icon: java,
   },
   {
-    name: "Python",
-    icon: python,
+    name: "C#",
+    icon: csharp,
+  },
+  {
+    name: "TypeScript",
+    icon: typescript,
+  },
+  {
+    name: "JavaScript",
+    icon: javascript,
+  },
+  {
+    name: "Assembly",
+    icon: assembly,
   },
   {
     name: "XAML",
     icon: xaml,
+  },
+  {
+    name: "HTML",
+    icon: html,
+  },
+  {
+    name: "CSS",
+    icon: css,
   },
   {
     name: "YAML",
@@ -174,15 +179,6 @@ export const languages: Technology[] = [
 
 export const librariesFrameworks: Technology[] = [
   {
-    name: "Flask",
-    icon: flask,
-  },
-  {
-    name: "Quart",
-    icon: quart,
-    hasRoundedCorners: true,
-  },
-  {
     name: "LangChain",
     icon: langchain,
   },
@@ -191,8 +187,38 @@ export const librariesFrameworks: Technology[] = [
     icon: langgraph,
   },
   {
+    name: "React JS",
+    icon: reactjs,
+  },
+  {
+    name: "Three JS",
+    icon: threejs,
+  },
+  {
+    name: "Flask",
+    icon: flask,
+  },
+  {
     name: "Llama Index",
     icon: llamaIndex,
+    hasRoundedCorners: true,
+  },
+  {
+    name: "Redux JS",
+    icon: redux,
+  },
+  {
+    name: ".NET MAUI",
+    icon: maui,
+    hasRoundedCorners: true,
+  },
+  {
+    name: "Material UI",
+    icon: mui,
+  },
+  {
+    name: "Quart",
+    icon: quart,
     hasRoundedCorners: true,
   },
   {
@@ -201,37 +227,16 @@ export const librariesFrameworks: Technology[] = [
     hasRoundedCorners: true,
   },
   {
-    name: "React JS",
-    icon: reactjs,
-  },
-  {
-    name: "Redux JS",
-    icon: redux,
-  },
-  {
-    name: "Three JS",
-    icon: threejs,
-  },
-  {
-    name: "Apache Maven",
-    icon: maven,
-  },
-  {
     name: "Javalin",
     icon: javalin,
-  },
-  {
-    name: "Material UI",
-    icon: mui,
   },
   {
     name: "Bootstrap",
     icon: bootstrap,
   },
   {
-    name: ".NET MAUI",
-    icon: maui,
-    hasRoundedCorners: true,
+    name: "Apache Maven",
+    icon: maven,
   },
 ];
 
@@ -241,43 +246,21 @@ export const tools: Technology[] = [
     icon: docker,
   },
   {
-    name: "Podman",
-    icon: podman,
-  },
-  {
-    name: "Eclipse",
-    icon: eclipse,
-  },
-  {
-    name: "Git",
-    icon: git,
-  },
-  {
-    name: "Google Firebase",
-    icon: firebase,
-  },
-  {
     name: "Linux",
     icon: linux,
-  },
-  {
-    name: "MariaDB",
-    icon: mariadb,
-    hasRoundedCorners: true,
-  },
-  {
-    name: "MinIO",
-    icon: minio,
   },
   {
     name: "Neo4j",
     icon: neo4j,
     hasRoundedCorners: true,
   },
-
   {
-    name: "PuTTy",
-    icon: putty,
+    name: "Google Firebase",
+    icon: firebase,
+  },
+  {
+    name: "Visual Studio Code",
+    icon: vscode,
   },
   {
     name: "SonarQube",
@@ -289,16 +272,37 @@ export const tools: Technology[] = [
     icon: visualstudio,
   },
   {
-    name: "Visual Studio Code",
-    icon: vscode,
+    name: "Git",
+    icon: git,
+  },
+  {
+    name: "MariaDB",
+    icon: mariadb,
+    hasRoundedCorners: true,
+  },
+  {
+    name: "Podman",
+    icon: podman,
   },
   {
     name: "VMWare",
     icon: vmware,
   },
   {
+    name: "MinIO",
+    icon: minio,
+  },
+  {
+    name: "Eclipse",
+    icon: eclipse,
+  },
+  {
     name: "WinSCP",
     icon: winscp,
+  },
+  {
+    name: "PuTTy",
+    icon: putty,
   },
 ];
 
@@ -309,7 +313,7 @@ export const projects: Project[] = [
     title: "AI Tour Guide",
     category: "AI",
     image: tourguide,
-    videoUrl: "https://www.youtube.com/watch?v=hNxQ2DMKSy4",
+    videoUrl: "https://youtu.be/so48zYexZfI?si=2IMUX2R59pMKIfEm",
     description: `Developed an AI-powered tour guide application deployed on an Android tablet, enabling users to verbally ask questions about Miami University’s College of Engineering. The app uses <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>Large Language Models (LLMs)</strong> with <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>Retrieval Augmented Generation (RAG)</strong> to deliver real-time answers based on custom data sources such as department stats, locations, and academic info.\n\nThe application supports <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>speech-to-text</strong> and <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>text-to-speech</strong> entirely locally on the tablet, ensuring fast, private, and reliable voice interaction.\n\nPowered by <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>Python</strong>, <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>Django</strong>, <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>LlamaIndex</strong>, <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>HTML</strong>, <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>CSS</strong>, and <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>JavaScript</strong>, the backend includes a robust Django admin interface that allows administrators to upload <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>PDFs</strong>, <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>CSVs</strong>, <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>JSON</strong> files, and webpage URLs directly into the local database. These files are immediately processed and indexed for use in the RAG pipeline—supporting real-time updates without system downtime.`,
   },
   {
@@ -355,6 +359,7 @@ export const projects: Project[] = [
     title: "Spotify Statistics",
     category: "Web Apps",
     image: spotify,
+    link: "https://spotify-track-tracer.web.app",
     videoUrl: "https://youtu.be/WJEyNmuQaJY",
     description: `Full-stack web application that connects to the <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>Spotify Web API</strong> to retrieve and display rich metadata for artists, albums, and tracks based on user authentication.\n\nThe app features dynamic routing, interactive UI components, and conditional rendering based on API responses. Users can explore artist profiles, album details, and individual track data including duration, genre, popularity, and more. <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>Spotify OAuth 2.0</strong> flow is used to securely authenticate users and provide scoped access to user data.\n\nFrontend built with <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>React</strong>, <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>TypeScript</strong>, and <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>Material UI</strong> for a responsive and visually cohesive interface. Backend developed with <strong style='font-size: 1.1em; color: rgb(25, 190, 207);'>Flask</strong> to act as a proxy server for Spotify API requests, handling token management and securing client secrets.`,
   },

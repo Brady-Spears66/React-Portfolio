@@ -1,7 +1,7 @@
 import { Box, Container, TextField, Typography, Button } from "@mui/material";
 import Grid from "@mui/material/Grid2";
 import React, { useState } from "react";
-import emailjs from "emailjs-com";
+import emailjs from "@emailjs/browser";
 import { v4 as uuidv4 } from "uuid";
 
 function Contact() {

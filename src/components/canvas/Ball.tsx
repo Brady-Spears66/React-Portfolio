@@ -28,8 +28,7 @@ const createRoundedTexture = (
   canvas.height = size;
 
   // Create a temporary image to draw the original texture
-  const img = originalTexture.image;
-
+  const img = originalTexture.image as CanvasImageSource;
   // Clear canvas
   ctx.clearRect(0, 0, size, size);
 
